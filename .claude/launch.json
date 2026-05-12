@@ -2,7 +2,7 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "Text Analyzer (Static)",
+      "name": "AI Text Analyzer (Static)",
       "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "http.server", "8080", "--directory", "C:\\Users\\BobMamurov\\text-analyzer"],
       "port": 8080
